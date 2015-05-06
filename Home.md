@@ -2,6 +2,7 @@ Welcome to the NaoRobot-TracknPickUp wiki!
 
 The robot Tracks a yellow object walks towards it and attempts to pick up the yellow ball.
 
+used in choregraphe 2.1.2
 
 Tracking code  
 from naoqi import ALProxy
